@@ -1,0 +1,6 @@
+input,button{
+  background-color: gray;
+  width: fit-content;
+  font-size: 50px;
+  color: white;
+}
